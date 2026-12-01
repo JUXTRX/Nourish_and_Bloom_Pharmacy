@@ -1,0 +1,6 @@
+{
+  "name": "Vitalia Pharmacy",
+  "description": "Clinical apothecary and pharmaceutical storefront with color-coded categories, prescription upload verification, real-time order tracking, loyalty rewards, and admin inventory analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

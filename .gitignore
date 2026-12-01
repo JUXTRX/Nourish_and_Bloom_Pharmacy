@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+data/
+.venv/
+__pycache__/
+*.pyc
+.aistudio/
+public/assets/aistudio/*
+!public/assets/aistudio/image_d1ec1e31.png
